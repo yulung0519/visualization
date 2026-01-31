@@ -34,6 +34,9 @@
       I suggested four ways to improve the graph. 
       First, add a timeline beneath the dots/circles to clearly indicate the start and end times of the graph. Second, increase the legend font size and provide more detailed information for each dot. Third, it may be helpful to present the percentage of leadership roles held by women, taking into account the size of each production. Lastly, it is critical to define what leadership means in the graph.
 
+      [Revison]
+      Improvement for the good visualization: (1) Make the Canada tota larger and different color to highlight the overall percentage. (2) May include less information on the graph. (3) Some of the description are repeative, such as "In 2021". This information can be include in the title. 
+
       
       ```
 - Word count should not exceed (as a maximum) 500 words for each visualization (i.e. 
